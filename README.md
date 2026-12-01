@@ -1,3 +1,15 @@
+## 版本線說明（2026-12-01）
+
+> ⚠️ **請勿推進或合併 `master`。** 以下使用方以 git 相依安裝本 fork 且未指定 ref，會跟著 `master` 走：`question-frame-api`、`eHanlin/ibw-ui-extensions`。
+
+| 版本線 | 內容 | 安裝方式 |
+|---|---|---|
+| `master`（舊版） | 上游 2020-09-14 版本＋建置產物；依賴 jQuery，`getInterface(2)` | `git+https://github.com/hanlin-edu-tech/mathquill.git#890e1be884e18c2851980b9391a0f8609619c746` |
+| `hanlin/upstream-20250602`（新版） | 上游 2025-06-02 原始碼（未修改）＋建置產物；無 jQuery，`getInterface(3)` | `github:hanlin-edu-tech/mathquill#v0.10.1-hanlin.1` |
+
+- 新專案請釘新版 tag，不要寫不帶 ref 的 git 相依。
+- 待上述未釘 ref 的使用方改用新版或下線後，再評估合併或封存舊版線。
+
 ## 使用情況調查（2026-11-09）
 
 > 本節為 hanlin-edu-tech repo 清理作業的調查紀錄，待負責人確認後決定封存或刪除。
